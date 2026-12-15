@@ -1,0 +1,20 @@
+Model: Support Vector Machine
+Total performances: 140
+Processing failures: 0
+Accuracy: 1.0000
+Macro F1: 1.0000
+Rule-based macro F1: 0.9637
+
+                    precision    recall  f1-score   support
+
+           aligned       1.00      1.00      1.00        20
+consistently_early       1.00      1.00      1.00        20
+ consistently_late       1.00      1.00      1.00        20
+     gradual_drift       1.00      1.00      1.00        20
+   isolated_errors       1.00      1.00      1.00        20
+    missing_events       1.00      1.00      1.00        20
+  random_variation       1.00      1.00      1.00        20
+
+          accuracy                           1.00       140
+         macro avg       1.00      1.00      1.00       140
+      weighted avg       1.00      1.00      1.00       140
